@@ -300,9 +300,23 @@
 
     .contact-manager-layout {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-columns: 1.05fr 1.2fr;
       gap: 1.2rem;
       align-items: start;
+    }
+
+    .screenshot-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.8rem;
+    }
+
+    .contact-card.screenshot {
+      grid-column: span 2;
+    }
+
+    .contact-card.architecture{
+      grid-column: 1;
     }
 
     .contact-card {
@@ -328,6 +342,17 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 1.2rem;
+    }
+
+    .image-container {
+      display: flex; /* This places the child elements side by side */
+      justify-content: space-around; /* Adds even space between the images */
+    }
+
+    .image-container img {
+      width: 30%; /* Adjust width and add margin/padding for spacing */
+      height: auto; /* Maintain aspect ratio */
+      /* Add more styles as needed, e.g., margin: 5px; */
     }
 
     footer {
@@ -413,7 +438,15 @@
         <aside class="panel" aria-label="Quick overview">
           <div>
             <h2>Quick Snapshot</h2>
-            <p class="text-muted">A simple recruiter-friendly summary of what to explore first.</p>
+            <li class="text-muted">CS Student at UCF, BS expected 2027</li>
+            <br>
+            <li class="text-muted">Focus: Software Engineering</li>
+            <br>
+            <li class="text-muted">Core Languages: Java, C, Python</li>
+            <br>
+            <li class="text-muted">Strengths: building applications, debugging complex code, problem solving</li>
+            <br>
+            <li class="text-muted">Interested in building reliable and maintainable software systems</li>
           </div>
           <div class="stats">
             <div class="stat">
@@ -441,8 +474,8 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Projects</h2>
-            <p>These are the projects that best show software engineering, implementation skill, and technical range.</p>
+            <h2>Recent Projects</h2>
+            <p>Recent projects that best show my software engineering, implementation skills, and technical range.</p>
           </div>
         </div>
 
@@ -474,12 +507,18 @@
             <div class="project-links">
               <a class="btn btn-primary" href="#featured">See why this is featured</a>
               <a class="btn btn-secondary" href="https://github.com/nyghts7/COP4331C-small-project" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a class="btn btn-secondary" href="https://poosdteam13.xyz/">Live Deployment</a>
             </div>
           </article>
 
           <article class="project-card">
             <div class="project-type">Android App</div>
             <h3>Record Keeper</h3>
+            <div class="image-container">
+                <img src="/images/rk-home.webp" alt="RecordKeeper App home page">
+                <img src="/images/rk-search.webp" alt="RecordKeeper search page">
+                <img src="/images/rk-selection.webp" alt="RecordKeeper selection page">
+            </div>
             <p class="text-muted">Android app for managing a personal vinyl collection with a Room-backed relational database.</p>
             <ul class="tech-list">
               <li>Java</li>
@@ -501,6 +540,7 @@
           <article class="project-card">
             <div class="project-type">Data Structures</div>
             <h3>SkipListSet</h3>
+            <img src="/images/skplist.webp" alt="Visualization of a skiplist">
             <p class="text-muted">Java implementation of a probabilistic skip list that emphasizes algorithmic reasoning and performance.</p>
             <ul class="tech-list">
               <li>Java</li>
@@ -526,39 +566,77 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Why Contact Manager Should Be the Centerpiece</h2>
-            <p>It shows the widest range of internship-relevant skills: full-stack development, APIs, deployment, debugging, and team-based software engineering.</p>
+            <h2>Team Project: friendArray</h2>
+            <a href="https://poosdteam13.xyz/">https://poosdteam13.xyz/</a>
+            <p>This project was made for COP 4331C. It required a team approach to full-stack web development, with APIs, deployment, debugging, and UI refinement. My role was the Project Manager while also contributing to Database and Front End development.</p>
           </div>
         </div>
 
         <div class="contact-manager-layout">
           <div class="contact-card">
-            <h3>Why recruiters will care about this project</h3>
+            <h3>Project Manager, Database, and Front End Roles</h3>
             <ul>
-              <li>It demonstrates end-to-end software development rather than a classroom-only algorithm exercise.</li>
-              <li>It includes front end, back end, database design, authentication, and deployment.</li>
-              <li>It sounds like work that maps directly to internship tasks on web and product teams.</li>
-              <li>It also shows collaboration, which is a strong signal for software engineering internships.</li>
+              <li>I set goals and facilitated teamwork to help team members build upon each other's progress</li>
+              <li>Ensured project requirements were being fulfilled.</li>
+              <li>Created documentation for the team to present our product to the class.</li>
+              <li>Created the MySQL database and tables.</li>
+              <li>Created landing page and login page.</li>
+              <li>Created the JavaScript for the Contacts page.</li>
+              <li>Refined UI on Contacts page using a modern Bootstrap framework.</li>
             </ul>
 
-            <h3 style="margin-top:1.2rem;">Best content to show on this project page</h3>
+            <h3 style="margin-top:1.2rem;">Tech Stack List</h3>
             <ul>
-              <li>One-sentence summary at the top.</li>
-              <li>Tech stack list.</li>
-              <li>3 to 4 screenshots: login, contact list, add/edit form, search results.</li>
-              <li>Short bullet list of key features.</li>
-              <li>What you personally implemented.</li>
-              <li>GitHub repo link and, if available, live deployment link.</li>
+              <li>Linux</li>
+              <li>Apache</li>
+              <li>MySQL</li>
+              <li>PHP</li>
+              <li>Dbeaver</li>
+              <li>GitHub</li>
+              <li>Discord</li>
+              <li>Bootstrap Studio</li>
             </ul>
           </div>
 
           <div class="contact-card">
-            <h3>Suggested screenshot slots</h3>
-            <div class="shot">Login / Registration Screen Screenshot</div>
-            <div class="shot">Contacts List + Search / Pagination Screenshot</div>
-            <div class="shot">Add or Edit Contact Form Screenshot</div>
-            <div class="shot">Optional: Architecture or API Diagram</div>
+              <h3>Simple Architecture Diagram</h3>
+              <p class="text-muted">Basic Structure of the Contact Manager app</p>
+              <div style="display:grid; gap:0.9rem; margin-top:1rem;">
+                <div style="border:1px solid var(--border); border-radius:14px; padding:1rem; background:#fbfdff; text-align:center;">
+                  <strong>Frontend</strong><br>
+                  HTML / CSS / JavaScript<br>
+                  <span class="text-muted">Login, search, add, edit, delete workflows</span>
+                </div>
+                <div style="text-align:center; color:var(--accent); font-weight:700;">↓ API Requests / JSON ↓</div>
+                <div style="border:1px solid var(--border); border-radius:14px; padding:1rem; background:#fbfdff; text-align:center;">
+                  <strong>PHP Backend</strong><br>
+                  Authentication + CRUD Endpoints<br>
+                  <span class="text-muted">Processes requests and validates user actions</span>
+                </div>
+                <div style="text-align:center; color:var(--accent); font-weight:700;">↓ SQL Queries ↓</div>
+                <div style="border:1px solid var(--border); border-radius:14px; padding:1rem; background:#fbfdff; text-align:center;">
+                  <strong>MySQL Database</strong><br>
+                  Users + Contacts Tables<br>
+                  <span class="text-muted">Stores accounts, contact records, and persistent data</span>
+                </div>
+                <div style="text-align:center; color:var(--accent); font-weight:700;">↓ Hosted On ↓</div>
+                <div style="border:1px solid var(--border); border-radius:14px; padding:1rem; background:#fbfdff; text-align:center;">
+                  <strong>Deployment</strong><br>
+                  DigitalOcean + Apache + SSL
+                </div>
+              </div>
+            </div>
           </div>
+          
+          <div class="contact-card screenshots" style="margin-top:1.2rem;">
+            <h3>Screenshots</h3>
+            <div class="screenshot-grid" >
+              <div class="shot"><img src="/images/cm-home.webp" alt="Contact Manager Login Screen Screenshot"></div>
+              <div class="shot"><img src="/images/cm-search.webp" alt="Contact Manager Contacts List + Search / Pagination Screenshot"></div>
+              <div class="shot"><img src="/images/cm-add.webp" alt="Contact Manager Add or Edit Contact Form Screenshot"></div>
+              <div class="shot"><img src="/images/cm-api.webp" alt="Contact Manager API documentation on SwaggerHub"></div>
+            </div>
+        </div>
         </div>
       </div>
     </section>
@@ -568,7 +646,6 @@
         <div class="section-head">
           <div>
             <h2>Project Page Content Guide</h2>
-            <p>Use this same structure for Record Keeper, SkipListSet, and any future projects.</p>
           </div>
         </div>
 
@@ -576,19 +653,19 @@
           <div class="contact-card">
             <h3>Record Keeper</h3>
             <ul>
-              <li>Lead with the app purpose: managing a personal vinyl collection.</li>
-              <li>Show 2 to 3 Android screenshots or a short GIF.</li>
-              <li>Highlight Room database design, RecyclerView, and image handling.</li>
-              <li>Include a short “What I learned” section.</li>
+              <li>An Android app created in Android Studio to help manage a personal vinyl collection.</li>
+              <li>Using a Room database, users perform CRUD operations on a SQLite file locally stored on their device.</li>
+              <li>What I learned: How to incorporate different views, activities, and intents into a single app.</li>
+              <li>Challenges: learning to work with a RecyclerView, calling implicit intents, storing images locally instead of in the SQLite file</li>
             </ul>
           </div>
           <div class="contact-card" id="skiplist">
             <h3>SkipListSet</h3>
             <ul>
-              <li>Use a simple diagram instead of screenshots.</li>
-              <li>Explain the SortedSet goal and the probabilistic structure clearly.</li>
-              <li>Show one small benchmark chart or example operation walkthrough.</li>
-              <li>Emphasize algorithmic thinking and implementation detail.</li>
+              <li>A skiplist is a probabilistic data structure that has an average search of O(log n).</li>
+              <li>Each element added to the list at a base level has a random chance of also being included in the next level.</li>
+              <li>The levels allow for binary search operations and eliminating sections of elements in the list.</li>
+              <li>The project's goal was to create a generic collection that could be incorporated into the Java Collections library.</li>
             </ul>
           </div>
         </div>
@@ -600,14 +677,17 @@
         <div class="section-head">
           <div>
             <h2>About</h2>
-            <p>Keep this section short. The projects should do most of the talking.</p>
           </div>
         </div>
 
         <div class="about-grid">
           <div class="contact-card">
             <p>
-              I’m a Computer Science student at the University of Central Florida with experience building Android applications, full-stack web apps, and core data-structure implementations. My main interests are software engineering, systems programming, and practical problem solving.
+              I’m a Computer Science student at the University of Central Florida with a strong interest in software engineering and systems development. My projects range from full-stack web applications to Android apps and core data structure implementations in Java.
+
+Before returning to school for computer science, I worked in technical support at Cornell University and later managed retail operations, experiences that strengthened my problem-solving and leadership skills.
+
+I’m currently seeking software engineering internship opportunities where I can contribute to real-world systems and continue improving as a developer.
             </p>
           </div>
           <div class="contact-card" id="resume">
