@@ -370,6 +370,33 @@
       margin-top: 0.85rem;
     }
 
+    .figure {
+      margin: 0;
+    }
+
+    .figure img {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .figure figcaption {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.5rem;
+    }
+
+    .tracescope-shots {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .tracescope-shots .wide {
+      grid-column: span 2;
+    }
+
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -402,6 +429,14 @@
       }
 
       .project-card.featured {
+        grid-column: span 1;
+      }
+
+      .tracescope-shots {
+        grid-template-columns: 1fr;
+      }
+
+      .tracescope-shots .wide {
         grid-column: span 1;
       }
     }
@@ -439,8 +474,10 @@
       <a class="brand" href="#top">Aviel Dahaman</a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#projects">Projects</a>
+        <a href="#tracescope">Tracescope</a>
         <a href="#featured">Taskademia</a>
         <a href="#friendarray">friendArray</a>
+        <a href="#coursework">Coursework</a>
         <a href="#about">About</a>
         <a href="#resume">Resume</a>
         <a href="https://github.com/avield" target="_blank" rel="noreferrer">GitHub</a>
@@ -453,9 +490,9 @@
       <div class="container hero-grid">
         <div class="hero-card">
           <span class="eyebrow">Computer Science Portfolio</span>
-          <h1>Building full-stack web apps, mobile apps, and systems projects with clean structure and practical problem solving.</h1>
+          <h1>Building full-stack apps and AI developer tools, with eighteen years of leading teams behind me.</h1>
           <p class="subtitle">
-            I’m Aviel Dahaman, a Computer Science student at the University of Central Florida. I build full-stack applications, mobile apps, and core data-structure projects using tools like React, TypeScript, Node.js, Java, C, Python, and JavaScript.
+            I’m Aviel Dahaman, a Computer Science student at the University of Central Florida graduating in May 2027. I build full-stack web apps, tools that use the Claude API, and systems projects in C and Java.
           </p>
           <ul class="tags" aria-label="Core technologies">
             <li>Java</li>
@@ -465,7 +502,7 @@
             <li>React</li>
             <li>TypeScript</li>
             <li>Node.js</li>
-            <li>Android</li>
+            <li>Claude API</li>
             <li>MongoDB</li>
           </ul>
           <div class="button-row">
@@ -478,32 +515,30 @@
         <aside class="panel" aria-label="Quick overview">
           <div>
             <h2>Quick Snapshot</h2>
-            <li class="text-muted">CS Student at UCF, BS expected 2027</li>
-            <br>
-            <li class="text-muted">Focus: Software Engineering</li>
-            <br>
-            <li class="text-muted">Core Languages: Java, C, Python</li>
-            <br>
-            <li class="text-muted">Strengths: building applications, debugging complex code, problem solving</li>
-            <br>
-            <li class="text-muted">Interested in building reliable and maintainable software systems</li>
+            <ul class="text-muted">
+              <li>B.S. in Computer Science, UCF, May 2027</li>
+              <li>Seeking full-time software engineering roles</li>
+              <li>Core languages: TypeScript, Java, C, Python</li>
+              <li>Building with AI: Claude API, Claude Code, Codex</li>
+              <li>Eighteen years leading teams in retail management</li>
+            </ul>
           </div>
           <div class="stats">
             <div class="stat">
-              <strong>5</strong>
-              <span>Featured technical projects</span>
+              <strong>4.00</strong>
+              <span>GPA at UCF</span>
             </div>
             <div class="stat">
-              <strong>2</strong>
-              <span>Degrees, including CS at UCF</span>
+              <strong>12</strong>
+              <span>Task types my Claude pipeline labels</span>
             </div>
             <div class="stat">
-              <strong>Full Stack</strong>
-              <span>Web app deployment and APIs</span>
+              <strong>6</strong>
+              <span>Prototype tools built on real agent logs</span>
             </div>
             <div class="stat">
-              <strong>Android</strong>
-              <span>Java, Room, RecyclerView</span>
+              <strong>18 yrs</strong>
+              <span>Leading teams and owning results</span>
             </div>
           </div>
         </aside>
@@ -515,7 +550,7 @@
         <div class="section-head">
           <div>
             <h2>Recent Projects</h2>
-            <p>Recent projects that best show my software engineering, implementation skills, and technical range.</p>
+            <p>Two team projects: an AI developer tool I’m building for my senior design sponsor, and a deployed full-stack web app.</p>
           </div>
         </div>
 
@@ -523,7 +558,35 @@
           <article class="project-card featured">
             <div class="project-top">
               <div>
-                <div class="project-type">Featured Project</div>
+                <div class="project-type">Senior Design Project · 6-person team · Sponsored by UCF’s SAGE Lab</div>
+                <h3>Tracescope</h3>
+              </div>
+            </div>
+            <p class="text-muted">
+              A web app that reads the session logs of AI coding agents such as Claude Code and Codex, works out what kinds of software engineering work the session held, and shows developers what the agent did for each one, with evidence from the log.
+            </p>
+            <ul class="tech-list">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>Vite</li>
+              <li>Claude API</li>
+              <li>Electron</li>
+            </ul>
+            <ul>
+              <li>Built the Claude API pipeline the whole app is organized around: it labels every agent step with one of 12 software engineering task types and the request it served.</li>
+              <li>Prototyped six visualization tools on real agent logs, such as tracing an error back to the changes that could have caused it.</li>
+              <li>Built drill-down views that lead from a chart to the exact code edit or test run, with keyboard navigation.</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-primary" href="#tracescope">See screenshots and details</a>
+            </div>
+          </article>
+
+          <article class="project-card featured">
+            <div class="project-top">
+              <div>
+                <div class="project-type">Team Project · COP 4331C</div>
                 <h3>Taskademia</h3>
               </div>
             </div>
@@ -549,59 +612,75 @@
               <li>Deployed the production web app with a custom domain, nginx reverse proxy, SSL, PM2 process management, and GitHub Actions deployment workflow.</li>
             </ul>
             <div class="project-links">
-              <a class="btn btn-primary" href="#featured">See why this is featured</a>
+              <a class="btn btn-primary" href="#featured">See screenshots and details</a>
               <a class="btn btn-secondary" href="https://github.com/avield/COP4331-large-project" target="_blank" rel="noreferrer">GitHub Repo</a>
               <a class="btn btn-secondary" href="https://taskademia.app/" target="_blank" rel="noreferrer">Live Deployment</a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
 
-          <article class="project-card">
-            <div class="project-type">Android App</div>
-            <h3>Record Keeper</h3>
-            <div class="image-container">
-                <img src="/images/rk-home.webp" alt="RecordKeeper App home page">
-                <img src="/images/rk-search.webp" alt="RecordKeeper search page">
-                <img src="/images/rk-selection.webp" alt="RecordKeeper selection page">
-            </div>
-            <p class="text-muted">Android app for managing a personal vinyl collection with a Room-backed relational database.</p>
-            <ul class="tech-list">
-              <li>Java</li>
-              <li>Android Studio</li>
-              <li>SQLite</li>
-              <li>Room</li>
-            </ul>
-            <ul>
-              <li>Built album and artist management features with relational entities.</li>
-              <li>Created dynamic list interfaces using RecyclerView and custom adapters.</li>
-              <li>Integrated image handling for album artwork presentation.</li>
-            </ul>
-            <div class="project-links">
-              <a class="btn btn-secondary" href="#record-keeper">View Details</a>
-              <a class="btn btn-secondary" href="https://github.com/avield/Record-Keeper" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
+    <section id="tracescope">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Tracescope: Seeing What an AI Coding Agent Did</h2>
+            <p>Developers who work with AI coding agents are left with long, raw session logs. Tracescope reads a session, splits it into the kinds of work it contained (debugging, building a feature, testing, and more), and gives each one views built for that kind of work. The code is in a private repository owned by our sponsor; the screenshots below show a sample session.</p>
+          </div>
+        </div>
 
-          <article class="project-card">
-            <div class="project-type">Data Structures</div>
-            <h3>SkipListSet</h3>
-            <img src="/images/skplist.webp" alt="Visualization of a skiplist">
-            <p class="text-muted">Java implementation of a probabilistic skip list that emphasizes algorithmic reasoning and performance.</p>
-            <ul class="tech-list">
-              <li>Java</li>
-              <li>SortedSet</li>
-              <li>Iterators</li>
-              <li>Complexity Analysis</li>
-            </ul>
+        <div class="contact-manager-layout">
+          <div class="contact-card">
+            <h3>My Contributions</h3>
             <ul>
-              <li>Implemented a skip list that conforms to the SortedSet interface.</li>
-              <li>Developed custom iterator behavior and compared performance with TreeSet.</li>
-              <li>Analyzed runtime behavior and probabilistic balancing properties.</li>
+              <li>Designed and built the classifier the app is organized around. It condenses each session into a digest, calls the Claude API to label every agent step with one of 12 software engineering task types and the request it served, and checks the answer before the app uses it.</li>
+              <li>Kept the user’s code private: the digest leaves out file contents, diffs, and command output, replaces home folders with ~, and scrubs secrets before anything is sent.</li>
+              <li>Used JSON-schema structured output, prompt caching, and a per-session disk cache, so reopening a session costs nothing.</li>
+              <li>Prototyped six visualization tools on real agent logs, including one that traces an error back to suspect changes, and packaged one as an Electron desktop app for macOS and Windows.</li>
+              <li>Built drill-down views that lead from a chart to the exact code edit or test run, with keyboard navigation and automated accessibility checks.</li>
             </ul>
-            <div class="project-links">
-              <a class="btn btn-secondary" href="#skiplist">View Details</a>
-              <a class="btn btn-secondary" href="https://github.com/avield/SkipListSet" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+
+          <div class="contact-card">
+            <h3>How It Works</h3>
+            <div class="feature-list">
+              <div class="feature-item">
+                <strong>Parse</strong>
+                <p class="text-muted">Reads Claude Code and Codex logs into one stream of reads, edits, commands, and test runs, skipping unreadable lines.</p>
+              </div>
+              <div class="feature-item">
+                <strong>Classify</strong>
+                <p class="text-muted">My Claude API pipeline labels each step with its task, such as debugging, feature work, or testing.</p>
+              </div>
+              <div class="feature-item">
+                <strong>Visualize</strong>
+                <p class="text-muted">Each task gets its own views: a timeline of what the agent tried, what changed, and what was tested.</p>
+              </div>
+              <div class="feature-item">
+                <strong>Drill down</strong>
+                <p class="text-muted">From any chart to the step behind it: the code edit, the command and its output, and what the agent said.</p>
+              </div>
             </div>
-          </article>
+          </div>
+        </div>
+
+        <div class="contact-card" style="margin-top:1.2rem;">
+          <h3>Screenshots</h3>
+          <div class="tracescope-shots">
+            <figure class="figure wide">
+              <img src="/images/tracescope-overview.webp" alt="Tracescope session overview: a timeline of agent steps colored by software engineering task, with a card for each task" loading="lazy">
+              <figcaption>Session overview. The timeline and task list come from the labels my classifier produces.</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="/images/tracescope-debug.webp" alt="Tracescope Debugging page: the steps of the debugging work, failed edits marked, and findings" loading="lazy">
+              <figcaption>The debugging work in the session, with the edits that failed and were retried.</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="/images/tracescope-feature.webp" alt="Tracescope Building a feature page: the agent's edits and the files it created" loading="lazy">
+              <figcaption>The feature work: the files the agent created and edited, linked to the steps behind them.</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -610,7 +689,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Featured Project: Taskademia</h2>
+            <h2>Taskademia</h2>
             <a href="https://taskademia.app/" target="_blank" rel="noreferrer">https://taskademia.app/</a>
             <p>Taskademia is a student-focused collaboration platform created for COP 4331C. It helps users create project teams, discover public projects, request to join teams, manage members, assign tasks, and track project progress from one central workspace.</p>
           </div>
@@ -673,7 +752,6 @@
 
         <div class="contact-card screenshots" style="margin-top:1.2rem;">
           <h3>Screenshots</h3>
-          <p class="text-muted">Replace these image paths with the four Taskademia screenshots you want to showcase.</p>
           <div class="screenshot-grid">
             <div class="shot taskademia-shot"><img src="/images/taskademia-dashboard.webp" alt="Taskademia project dashboard screenshot"></div>
             <div class="shot taskademia-shot"><img src="/images/taskademia-kanban.webp" alt="Taskademia Kanban task board screenshot"></div>
@@ -762,55 +840,65 @@
       </div>
     </section>
 
-    <section id="record-keeper">
+    <section id="coursework">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Project Page Content Guide</h2>
+            <h2>Coursework</h2>
+            <p>Smaller projects from my classes in systems programming, data structures, and mobile development.</p>
           </div>
         </div>
 
         <div class="about-grid">
-          <div class="contact-card">
-            <h3>Record Keeper</h3>
+          <div class="contact-card" id="compiler">
+            <h3>PL/0 Compiler</h3>
+            <ul class="tech-list"><li>C</li></ul>
             <ul>
-              <li>An Android app created in Android Studio to help manage a personal vinyl collection.</li>
-              <li>Using a Room database, users perform CRUD operations on a SQLite file locally stored on their device.</li>
-              <li>What I learned: How to incorporate different views, activities, and intents into a single app.</li>
-              <li>Challenges: learning to work with a RecyclerView, calling implicit intents, storing images locally instead of in the SQLite file</li>
-              <a class="btn btn-secondary" href="https://github.com/avield/Record-Keeper" target="_blank" rel="noreferrer">GitHub</a>
+              <li>A compiler for the PL/0 language, with a lexical analyzer, a syntax parser, and a code generator.</li>
+              <li>Outputs assembly code that runs on a companion virtual machine, plus a human-readable listing.</li>
             </ul>
+            <div class="project-links">
+              <a class="btn btn-secondary" href="https://github.com/avield/pl0-compiler" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </div>
+          <div class="contact-card" id="multithreaded">
+            <h3>Multithreaded Hash Table</h3>
+            <ul class="tech-list"><li>C</li><li>Linux</li></ul>
+            <ul>
+              <li>Threads run create, read, update, and delete operations on a shared hash table, similar to a small database.</li>
+              <li>Reader-writer locks let readers share access without starvation or deadlock.</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-secondary" href="https://github.com/avield/multithreaded-hash-table" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
           </div>
           <div class="contact-card" id="skiplist">
             <h3>SkipListSet</h3>
+            <img src="/images/skplist.webp" alt="Visualization of a skip list" loading="lazy">
+            <ul class="tech-list"><li>Java</li><li>Collections</li></ul>
             <ul>
-              <li>A skiplist is a probabilistic data structure that has an average search of O(log n).</li>
-              <li>Each element added to the list at a base level has a random chance of also being included in the next level.</li>
-              <li>The levels allow for binary search operations and eliminating sections of elements in the list.</li>
-              <li>The project's goal was to create a generic collection that could be incorporated into the Java Collections library.</li>
+              <li>A generic skip list that implements Java’s SortedSet interface, with average O(log n) search.</li>
+              <li>Custom iterator, and performance compared against TreeSet.</li>
+            </ul>
+            <div class="project-links">
               <a class="btn btn-secondary" href="https://github.com/avield/SkipListSet" target="_blank" rel="noreferrer">GitHub</a>
-            </ul>
+            </div>
           </div>
-          <div class="contact-card" id="multithreaded">
-            <h3>Multi-Threaded Hash Table</h3>
+          <div class="contact-card" id="record-keeper">
+            <h3>Record Keeper</h3>
+            <div class="image-container">
+              <img src="/images/rk-home.webp" alt="Record Keeper home screen" loading="lazy">
+              <img src="/images/rk-search.webp" alt="Record Keeper search screen" loading="lazy">
+              <img src="/images/rk-selection.webp" alt="Record Keeper album screen" loading="lazy">
+            </div>
+            <ul class="tech-list"><li>Java</li><li>Android</li><li>Room</li><li>SQLite</li></ul>
             <ul>
-              <li>Created a multi-threaded hash table</li>
-              <li>Written in C, using Linux</li>
-              <li>Each thread peforms CRUD operations on a file, similar to SQLite</li>
-              <li>Implements reader and writer locks without starvation or deadlock</li>
-              <a class="btn btn-secondary" href="https://github.com/avield/multithreaded-hash-table" target="_blank" rel="noreferrer">GitHub</a>
+              <li>An Android app for managing a vinyl collection, backed by a local Room database.</li>
+              <li>Lists built with RecyclerView and custom adapters; album art stored on the device.</li>
             </ul>
-          </div>
-          <div class="contact-card" id="compiler">
-            <h3>PL/0 Compiler</h3>
-            <ul>
-              <li>Created a compiler for PL/0 programming language, written in C</li>
-              <li>Implements a lexical analyzer that produces tokens according to the language's regex</li>
-              <li>Implements a syntax parser that ensures tokens follow the language's syntax</li>
-              <li>Implements an intermediate code generator that takes tokens and outputs an integer-based assembly code to a file and a human-readable assembly code to the console</li>
-              <li>Output file can be then input to the VM program to run a program</li>
-              <a class="btn btn-secondary" href="https://github.com/avield/pl0-compiler" target="_blank" rel="noreferrer">GitHub</a>
-            </ul>
+            <div class="project-links">
+              <a class="btn btn-secondary" href="https://github.com/avield/Record-Keeper" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
           </div>
         </div>
       </div>
@@ -827,11 +915,13 @@
         <div class="about-grid">
           <div class="contact-card">
             <p>
-              I’m a Computer Science student at the University of Central Florida with a strong interest in software engineering and systems development. My projects range from full-stack web applications to Android apps and core data structure implementations in Java.
-
-Before returning to school for computer science, I worked in technical support at Cornell University and later managed retail operations, experiences that strengthened my problem-solving and leadership skills.
-
-I’m currently seeking software engineering internship opportunities where I can contribute to real-world systems and continue improving as a developer.
+              I’m a Computer Science student at the University of Central Florida, graduating in May 2027. My work ranges from AI developer tools and full-stack web apps to compilers and concurrent programs in C.
+            </p>
+            <p>
+              Before returning to school, I worked in technical support at Cornell University and then spent eighteen years in retail management, leading teams, owning results, and solving customers’ problems. I earned my 4.00 GPA while working 45 hours a week.
+            </p>
+            <p>
+              I’m looking for a full-time software engineering role starting after graduation.
             </p>
           </div>
           <div class="contact-card" id="resume">
